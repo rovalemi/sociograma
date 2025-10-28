@@ -6,7 +6,8 @@ Los datos se procesan con **PHP** y se almacenan de forma **ligera en JSON**.
 ---
 
 ## 📁 Estructura del proyecto
-
+```text
+/
 sociograma/
 │
 ├── assets/
@@ -29,6 +30,7 @@ sociograma/
 ├── docker-compose.yml
 ├── .gitignore
 └── README.md
+```
 
 ---
 
